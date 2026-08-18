@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Entrar — Burger Aurora</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="index.html" class="navbar__logo">🔥 <span>Burger</span> Aurora</a>
+    <nav>
+      <ul class="navbar__links">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="cardapio.html">Cardápio</a></li>
+        <li><a href="reservas.html">Reservas</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </nav>
+    <div class="navbar__cta">
+      <button class="navbar__toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main class="auth-wrap">
+    <div class="auth-card">
+      <div class="auth-card__logo">🔥 <span>Burger</span> Aurora</div>
+      <p class="subtitle">Entre para acompanhar seus pedidos e reservas.</p>
+
+      <!-- Formulário estático: sem autenticação real nesta fase.
+           Ação simulada — ver Fase 21 (Dados Simulados) e Fase 20 (Flask). -->
+      <form action="#" method="post">
+        <div class="field">
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" placeholder="voce@email.com" required>
+        </div>
+
+        <div class="field">
+          <label for="senha">Senha</label>
+          <input type="password" id="senha" name="senha" placeholder="••••••••" required>
+          <p class="field__hint">Esqueceu a senha? <a href="#" style="color:var(--mustard);">Recuperar acesso</a></p>
+        </div>
+
+        <button type="submit" class="btn btn--primary btn--block">Entrar</button>
+      </form>
+
+      <div class="auth-divider">ou</div>
+
+      <a href="index.html" class="btn btn--secondary btn--block">Continuar sem login</a>
+
+      <p class="auth-footer">Ainda não tem conta? <a href="#">Cadastre-se</a></p>
+    </div>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>
